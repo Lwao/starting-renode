@@ -1,0 +1,14 @@
+using sysbus
+$name?="stm32f4_disco"
+mach create $name
+machine LoadPlatformDescription @platforms/boards/stm32f4_discovery-kit.repl
+
+# sysbus LoadELF @template/build/template.elf
+sysbus LoadELF @hello_world.ino.elf
+
+# sysbus.cpu LogFunctionNames True
+# logFile @/home/levy/Dev/repos/renode/function-trace.log
+
+showAnalyzer sysbus.usart1
+
+start

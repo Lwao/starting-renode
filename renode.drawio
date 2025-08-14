@@ -1,0 +1,42 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" version="27.0.9">
+  <diagram name="Page-1" id="o8dsmuCECdnzgXzoFVRc">
+    <mxGraphModel dx="460" dy="274" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-2" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://www.hwlibre.com/wp-content/uploads/2021/04/renode-logo.jpg;" vertex="1" parent="1">
+          <mxGeometry x="327" y="311" width="96.77" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" edge="1" parent="1" source="Ixa0oLzu0-hGQZp27IkT-3" target="Ixa0oLzu0-hGQZp27IkT-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-3" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.laptop;pointerEvents=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-4" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://m.media-amazon.com/images/I/81LZQD72lXL.jpg;rotation=45;" vertex="1" parent="1">
+          <mxGeometry x="450" y="211" width="109.09" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-9" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://www.renesas.com/sites/default/files/ek-ra6e2-board_0.png;" vertex="1" parent="1">
+          <mxGeometry x="332.49" y="160" width="85.79" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-10" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://www.makerhero.com/wp-content/uploads/2023/06/arduino-NANO-33-BLE-SENSE-rev2-1AC40-foto-prod-01.png;" vertex="1" parent="1">
+          <mxGeometry x="210" y="210" width="95" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.92;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" edge="1" parent="1" source="Ixa0oLzu0-hGQZp27IkT-3" target="Ixa0oLzu0-hGQZp27IkT-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="492" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ixa0oLzu0-hGQZp27IkT-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.08;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" edge="1" parent="1" source="Ixa0oLzu0-hGQZp27IkT-3" target="Ixa0oLzu0-hGQZp27IkT-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
